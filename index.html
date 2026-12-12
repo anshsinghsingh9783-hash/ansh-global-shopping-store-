@@ -79,8 +79,23 @@ footer{text-align:center;background:var(--navy);color:white;padding:25px}
   </section>
 </main>
 <footer>© 2026 ANSH GLOBAL. All rights reserved.</footer>
-<script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+ firebase.initializeApp({
+  apiKey: "AIzaSyBsS2Qiqq7w1-Un6KDSLPkyag5pgaQC1B4",
+  authDomain: "ansh-bbe0d.firebaseapp.com",
+  projectId: "ansh-bbe0d",
+  storageBucket: "ansh-bbe0d.firebasestorage.app",
+  messagingSenderId: "393310013581",
+  appId: "1:393310013581:web:74aad30c4ff94c8a2fbac4"
+});
+
+const db = firebase.firestore();
+
 const products=[
+  
+
+  
  {id:1,name:"Fashion",category:"Fashion",price:299,emoji:"👕"},
  {id:2,name:"Electronics",category:"Electronics",price:499,emoji:"📱"},
  {id:3,name:"Accessories",category:"Accessories",price:199,emoji:"⌚"},
